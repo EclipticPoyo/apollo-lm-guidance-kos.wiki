@@ -1,6 +1,6 @@
 # LM Guidance Computer: Pilot's Manual
 
-[Download as PDF](https://github.com/EclipticPoyo/apollo-lm-guidance-kos/blob/main/docs/MANUAL.pdf) · [Source code](https://github.com/EclipticPoyo/apollo-lm-guidance-kos)
+**Manual for release [v1.1](https://github.com/EclipticPoyo/apollo-lm-guidance-kos/releases/tag/v1.1)** · [Download as PDF](https://github.com/EclipticPoyo/apollo-lm-guidance-kos/blob/main/docs/MANUAL.pdf) · [Source code](https://github.com/EclipticPoyo/apollo-lm-guidance-kos)
 
 How to fly a powered descent and landing with the Apollo-inspired LM computer in KSP (kOS, Realism Overhaul, Sol).
 For installation see the [README](https://github.com/EclipticPoyo/apollo-lm-guidance-kos#readme).
