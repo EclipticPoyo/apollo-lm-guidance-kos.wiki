@@ -1,8 +1,18 @@
 **LM Guidance Computer**
 
-Manual for [v1.3](https://github.com/EclipticPoyo/apollo-lm-guidance-kos/releases/tag/v1.3)
+Manual for [v1.3.1](https://github.com/EclipticPoyo/apollo-lm-guidance-kos/releases/tag/v1.3.1)
 
-[Pilot's Manual](Home)
+[Start here: planning and flying](Home)
+
+[The DSKY](The-DSKY)
+
+[Alarms and settings](Alarms-and-Settings)
+
+[Differences and help](Differences-and-Help)
+
+[Quick reference](Quick-Reference)
+
+[Glossary](Glossary)
 
 [PDF manual](https://github.com/EclipticPoyo/apollo-lm-guidance-kos/blob/main/docs/MANUAL.pdf)
 
