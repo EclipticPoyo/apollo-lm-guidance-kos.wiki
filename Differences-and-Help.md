@@ -29,4 +29,4 @@
 
 - **A key moves the wrong way:** see the sign settings in section 8.
 - **P63 refuses to start:** see the table in section 7.
-- **Anything else:** the X in the DSKY window, then YES, ends the computer and gives you the controls. To report a bug, set `LM_LOG` to TRUE, fly again and send the logs from `0:/lm/logs/`.
+- **Anything else:** the X in the DSKY window, then YES, ends the computer and gives you the controls. Every ROD click is written to `0:/lm/logs/rod.log` whatever `LM_LOG` says. To report a bug, send that file, and set `LM_LOG` to TRUE, fly again and send the other logs from `0:/lm/logs/` too.

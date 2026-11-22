@@ -25,7 +25,7 @@
 |---|---|
 | **W/S** | P64, after **PRO**, SAS off: move the aim point 0.5° (J-class 1°) |
 | **A/D** | P64, after **PRO**, SAS off: move the aim point 2° (J-class 1°) |
-| **Shift** / **Ctrl** | P66: slower / faster descent, 1 ft/s a click. SAS on |
+| **H** or **Shift** / **N** or **Ctrl** | P66: slower / faster descent, 1 ft/s a click. SAS on |
 | SAS button | Off is AUTO (the computer steers); on is ATT HOLD (you hold the attitude) |
 
 **Nouns worth monitoring**

@@ -27,7 +27,7 @@
 | LMDE | the LM's descent engine |
 | ullage | a small push (RCS) that settles the propellant at the tank outlets before the engine lights |
 | redesignation | moving the aim point, the spot the lander steers to, during P64 |
-| ROD | rate of descent; a ROD click is one tap of Shift or Ctrl in P66 |
+| ROD | rate of descent; a ROD click is one tap of H, N, Shift or Ctrl in P66 |
 | window mode (`UP`, `KEEP`) | whether the ship turns so its window faces the site (`UP`) or keeps its roll (`KEEP`) |
 | AUTO, ATT HOLD | the two attitude modes: the computer steers, or the crew holds attitude (the SAS button) |
 | clock zero | the mission time the AGC clock counts from |

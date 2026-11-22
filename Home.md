@@ -1,6 +1,6 @@
 # LM Guidance Computer: Pilot's Manual
 
-**Manual for release [v1.3.1](https://github.com/EclipticPoyo/apollo-lm-guidance-kos/releases/tag/v1.3.1)** · [Download as PDF](https://github.com/EclipticPoyo/apollo-lm-guidance-kos/blob/main/docs/MANUAL.pdf) · [Source code](https://github.com/EclipticPoyo/apollo-lm-guidance-kos)
+**Manual for release [v1.3.2](https://github.com/EclipticPoyo/apollo-lm-guidance-kos/releases/tag/v1.3.2)** · [Download as PDF](https://github.com/EclipticPoyo/apollo-lm-guidance-kos/blob/main/docs/MANUAL.pdf) · [Source code](https://github.com/EclipticPoyo/apollo-lm-guidance-kos)
 
 How to fly a powered descent and landing in Kerbal Space Program (KSP) with an Apollo-style Lunar Module (LM) guidance computer, written in kOS and built for Realism Overhaul (RO) and the Sol planet pack. For installation see the [README](https://github.com/EclipticPoyo/apollo-lm-guidance-kos#readme).
 
@@ -44,7 +44,7 @@ You need:
 | 5 | Ignition | At 5 s before ignition `V99 N62` flashes: press **PRO** to enable the engine |
 | 6 | P64 | Starts by itself after braking. **PRO** permits redesignation, then **W/S** (0.5°) and **A/D** (2°) move the aim point |
 | 7 | P65 | Starts by itself. It nulls the horizontal speed and lands at 3 ft/s |
-| 8 | P66 (optional) | SAS on, then **Shift** (slower) or **Ctrl** (faster) to set the rate of descent yourself |
+| 8 | P66 (optional) | SAS on, then **H** or **Shift** (slower) or **N** or **Ctrl** (faster) to set the rate of descent yourself |
 | 9 | Touchdown | The CONTACT lamp lights, the engine cuts off, PROG shows 68. The X in the window, then YES, ends the computer |
 
 `V37 E 00 E` ends any programme at any time and hands the controls back.
@@ -108,7 +108,7 @@ The key sequences in this section are all you need for a normal landing; section
 3. At 5 s before ignition `V99 N62` flashes. **PRO** again enables the engine.
 4. The engine lights and burns. There is nothing to key (`V16 N60 E` shows speeds and height if you want them).
 5. P64 starts by itself. **PRO** permits redesignation, then **W/S/A/D** move the aim point.
-6. P65 lands the ship by itself. To fly the rate of descent yourself, switch SAS on and tap **Shift** or **Ctrl** (P66).
+6. P65 lands the ship by itself. To fly the rate of descent yourself, switch SAS on and tap **H** or **N** (or **Shift** or **Ctrl**) (P66).
 7. After CONTACT, P68 shows your landing position. **PRO** ends it.
 
 ### What each programme displays
@@ -154,9 +154,9 @@ The top three terminal lines show a live readout: the descent rate in m/s (posit
 
 ### P66: you control the rate of descent
 
-Switch SAS on, then tap **Shift** (slower descent) or **Ctrl** (faster). Each tap is one rate-of-descent click of 1 ft/s, and the first starts P66. The throttle then holds your commanded rate and you fly the attitude yourself with SAS on. A click in AUTO (SAS off) is ignored, as in Luminary. With SAS off again, P66 turns back into P65 and the commanded rate is kept for the next P66.
+Switch SAS on, then tap **H** (slower descent) or **N** (faster). **Shift** and **Ctrl** do the same, as in 1.3.1 (`ROD_KEYS`, appendix A). Each tap is one rate-of-descent click of 1 ft/s, and the first starts P66. The throttle then holds your commanded rate and you fly the attitude yourself with SAS on. A click in AUTO (SAS off) is ignored, as in Luminary, and the terminal says so. With SAS off again, P66 turns back into P65 and the commanded rate is kept for the next P66. H and N are KSP's default fore and aft translation keys (the manual calls the ROD input by them); with RCS on they also fire the jets along the thrust axis for as long as you hold them, so tap rather than hold. If you have rebound those keys, the clicks follow your binding for fore/aft translation.
 
-You can ask for P66 early: with SAS on and the engine lit at full throttle, a **Shift** or **Ctrl** tap in P63 or P64 starts P66 as soon as P65 would. **PRO** or **ENTR** in P65 or P66 drops the steering target until you change the attitude mode.
+You can ask for P66 early: with SAS on and the engine lit at full throttle, an **H**, **N**, **Shift** or **Ctrl** tap in P63 or P64 starts P66 as soon as P65 would. **PRO** or **ENTR** in P65 or P66 drops the steering target until you change the attitude mode.
 
 ### Touchdown and P68
 
@@ -168,6 +168,6 @@ With the J-class profile (`RUN dsky.` prints `LUMINARY210`), P63 and P64 work as
 
 - The ignition point is lower and further out, so the planner puts the descent orbit's perilune, where PDI happens, about 1 km higher than for Apollo 11.
 - P64 starts shorter (the time-to-go step is -70 s, not -110 s), and each redesignation click moves the aim point **1°** on both axes.
-- **There is no P65.** When time to go falls below 12 s, P64 hands over straight to **P66**, which holds the descent rate the approach had and lets **Shift** and **Ctrl** change it by 1 ft/s a click, in AUTO or with SAS on. It also **nulls the horizontal speed** by itself, leaning the thrust against the drift (time constant about 7 s). The terminal shows the descent rate, the commanded rate and the horizontal speed.
+- **There is no P65.** When time to go falls below 12 s, P64 hands over straight to **P66**, which holds the descent rate the approach had and lets **H** and **N** (or **Shift** and **Ctrl**) change it by 1 ft/s a click, in AUTO or with SAS on. It also **nulls the horizontal speed** by itself, leaning the thrust against the drift (time constant about 7 s). The terminal shows the descent rate, the commanded rate and the horizontal speed.
 - The landing radar is not used below 50 ft (15 m), and `V57 E` is cleared there. P63 shows `V06 N63` flashing from ignition until you key `V57 E` (and again after `V58 E`); **PRO**, **ENTR** and `V34 E` are ignored while it flashes.
 - P66's `V06 N60` flashes throughout. `V34 E` ends it; **PRO** or `V32 E` switches the horizontal nulling off and the lander holds the last commanded direction.

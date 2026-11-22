@@ -27,6 +27,7 @@ The defaults suit the RO LM. Settings live in a plain text file, `lm_config.txt`
 | `PAD_PROFILE` | `A11` | `A11` (Luminary 099) or `J` (Luminary 210): the software version, which picks the pad loads, programmes and store addresses. The planner menu sets it too, and a saved plan wins. With the uplink, set it to match the menu |
 | `DSKY_START` | `BLANK` | `BLANK` or `N60`: what the DSKY shows at start |
 | `P64_PITCH_SIGN`, `P64_YAW_SIGN` | 1, -1 | Flip (1 or -1) if a redesignation key moves the aim point the wrong way |
-| `P66_ROD_SIGN` | 1 | Flip if **Shift** and **Ctrl** change the rate of descent the wrong way |
+| `P66_ROD_SIGN` | 1 | Flip if **H** and **N** change the rate of descent the wrong way |
+| `ROD_KEYS` | BOTH | Which keys give ROD clicks: `BOTH` (H/N and Shift/Ctrl), `HN` (the translation keys only: the throttle lever is neither read nor written, for a pilot whose controller moves it) or `SHIFTCTRL` (the throttle lever only) |
 | `ALARMS` | `OFF` | Alarms replayed in the descent: `OFF`, `A11` (1202 at 301 s, 364 s, 585 s and 600 s and 1201 at 560 s after ignition; Apollo 11 software only) or your own list as `code@seconds`, for example `1202@315,1201@548` |
 | `BODY_NAME` | `Moon` | The body you land on |

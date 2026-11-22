@@ -16,6 +16,7 @@ The window copies the LM's DSKY: PROG (programme), VERB, NOUN and three data reg
 | KEY REL (key release) | a programme has a flashing request up and you have keyed over it. The **KEY REL** button gives the display back and shows the request again |
 | ALT, VEL | the landing radar's altitude or velocity data is not good (altitude above 12 km, velocity above 2000 ft/s, or a failed check) |
 | CONTACT | the lander has touched down |
+| ATT HOLD | SAS is on and the computer has recognised it (not a lamp on the real DSKY, the ATT HOLD switch was on the main panel). A ROD click (H, N, Shift or Ctrl) starts P66 while it is lit. It goes out when SAS goes off |
 
 The other lamps (UPLINK ACTY, uplink activity, lights during an uplink; NO ATT, STBY, TEMP, GIMBAL LOCK, RESTART and TRACKER never light).
 
@@ -33,7 +34,7 @@ Click the on-screen buttons. In this manual a single button is **bold**, and a k
 | **KEY REL** | Give the display back to a flashing request; with nothing flashing it only clears the lamp |
 | **+**, **-** | The signs in a keyed load |
 
-The keyboard also works while the kOS terminal has focus: V, N, digits, E (ENTR), P (PRO), C (CLR), R (RSET). Clicking needs no focus, so prefer it. The flying keys **W/S/A/D**, **Q/E**, **Shift** and **Ctrl** are KSP's own, read while the KSP window has focus.
+The keyboard also works while the kOS terminal has focus: V, N, digits, E (ENTR), P (PRO), C (CLR), R (RSET). Clicking needs no focus, so prefer it. The flying keys **W/S/A/D**, **Q/E**, **H**, **N**, **Shift** and **Ctrl** (the ROD clicks) are KSP's own, read while the KSP window has focus.
 
 ### Verbs and nouns
 

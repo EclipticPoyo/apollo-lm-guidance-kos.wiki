@@ -1,6 +1,6 @@
 **LM Guidance Computer**
 
-Manual for [v1.3.1](https://github.com/EclipticPoyo/apollo-lm-guidance-kos/releases/tag/v1.3.1)
+Manual for [v1.3.2](https://github.com/EclipticPoyo/apollo-lm-guidance-kos/releases/tag/v1.3.2)
 
 [Start here: planning and flying](Home)
 
